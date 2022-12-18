@@ -6,7 +6,7 @@
 ===
 
 - [Home]()
-- [How to Initialize]()
-- [Knight]()
-- [Goblin]()
-- [Credits]()
+- [Getting Started](https://github.com/kurtissfrost/knights-vs-goblins/wiki/Getting-Started)
+- [Knight](https://github.com/kurtissfrost/knights-vs-goblins/wiki/Knight)
+- [Goblin](https://github.com/kurtissfrost/knights-vs-goblins/wiki/Goblin)
+- [Credits](https://github.com/kurtissfrost/knights-vs-goblins/wiki/Credits)
