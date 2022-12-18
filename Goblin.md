@@ -1,3 +1,3 @@
 <p align="left">
-<img src="https://i.imgur.com/WeesDRh.png" alt="Goblin">
+<img src="https://i.imgur.com/yPpPTdW.png" alt="Goblin">
 </p>
